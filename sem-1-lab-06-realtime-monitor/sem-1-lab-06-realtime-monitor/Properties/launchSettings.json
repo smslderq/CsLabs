@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "sem-1-lab-06-realtime-monitor": {
+      "commandName": "Project",
+      "commandLineArgs": "--file"
+    }
+  }
+}
