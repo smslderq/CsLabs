@@ -1,0 +1,16 @@
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.exe
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.deps.json
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.runtimeconfig.json
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.runtimeconfig.dev.json
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.dll
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\bin\Debug\net10.0\sem-1-lab-01-server-monitoring.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.AssemblyInfoInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.AssemblyInfo.cs
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.csproj.CoreCompileInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.dll
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\refint\sem-1-lab-01-server-monitoring.dll
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-lab-01-server-monitoring.genruntimeconfig.cache
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\ref\sem-1-lab-01-server-monitoring.dll
+C:\Users\smsqq\source\repos\sem-1-lab-01-server-monitoring\sem-1-lab-01-server-monitoring\obj\Debug\net10.0\sem-1-la.E8578608.Up2Date

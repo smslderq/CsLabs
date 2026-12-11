@@ -1,0 +1,16 @@
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.exe
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.deps.json
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.runtimeconfig.json
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.runtimeconfig.dev.json
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.dll
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\bin\Debug\net10.0\sem-1-lab-02-server-config.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.AssemblyInfoInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.AssemblyInfo.cs
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.csproj.CoreCompileInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.dll
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\refint\sem-1-lab-02-server-config.dll
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-lab-02-server-config.genruntimeconfig.cache
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\ref\sem-1-lab-02-server-config.dll
+C:\Users\smsqq\source\repos\sem-1-lab-02-server-config\sem-1-lab-02-server-config\obj\Debug\net10.0\sem-1-la.0176F150.Up2Date

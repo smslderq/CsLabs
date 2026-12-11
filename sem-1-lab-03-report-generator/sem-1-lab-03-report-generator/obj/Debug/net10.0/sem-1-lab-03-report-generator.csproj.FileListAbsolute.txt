@@ -1,0 +1,17 @@
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.exe
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.deps.json
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.runtimeconfig.json
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.runtimeconfig.dev.json
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.dll
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\sem-1-lab-03-report-generator.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.AssemblyInfoInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.AssemblyInfo.cs
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.csproj.CoreCompileInputs.cache
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.dll
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\refint\sem-1-lab-03-report-generator.dll
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.pdb
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-lab-03-report-generator.genruntimeconfig.cache
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\ref\sem-1-lab-03-report-generator.dll
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\obj\Debug\net10.0\sem-1-la.32B4F533.Up2Date
+C:\Users\smsqq\source\repos\sem-1-lab-03-report-generator\sem-1-lab-03-report-generator\bin\Debug\net10.0\event_server.log
