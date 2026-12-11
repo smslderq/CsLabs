@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF4F5B34-5E06-4DAF-B4A7-66A3B78DE033}|Exampletests\\Exampletests.csproj|c:\\users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\exampletests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF4F5B34-5E06-4DAF-B4A7-66A3B78DE033}|Exampletests\\Exampletests.csproj|solutionrelative:exampletests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A87CCF02-90B4-4788-91D2-F7C007B71226}|sem-1-lab-04-event-log\\sem-1-lab-04-event-log.csproj|c:\\users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\sem-1-lab-04-event-log\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A87CCF02-90B4-4788-91D2-F7C007B71226}|sem-1-lab-04-event-log\\sem-1-lab-04-event-log.csproj|solutionrelative:sem-1-lab-04-event-log\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\Exampletests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Exampletests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\Exampletests\\UnitTest1.cs",
+              "RelativeToolTip": "Exampletests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:38:14.671Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\sem-1-lab-04-event-log\\Program.cs",
+              "RelativeDocumentMoniker": "sem-1-lab-04-event-log\\Program.cs",
+              "ToolTip": "C:\\Users\\smsqq\\source\\repos\\sem-1-lab-04-event-log\\sem-1-lab-04-event-log\\Program.cs",
+              "RelativeToolTip": "sem-1-lab-04-event-log\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T11:24:38.183Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
